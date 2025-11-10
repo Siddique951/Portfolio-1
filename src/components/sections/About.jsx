@@ -2,14 +2,14 @@ import { RevealOnScroll } from "../RevealOnScroll";
 
 export const About = () => {
     const frontendSkills = [
+        "HTML",
+        "CSS",
+        "Javascript",
         "React",
-        "Vue",
-        "TypeScript",
         "TailwindCSS",
-        "Svelte",
     ];
 
-    const backendSkills = ["Node.js", "Python", "AWS", "MongoDB", "GraphQL"];
+    const backendSkills = ["Node.js", "Express.js", "MongoDB",];
 
     return (
         <section
